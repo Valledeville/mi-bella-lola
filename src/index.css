@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --font-logo: "Pacifico", cursive;
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+
+  --bg-canvas: #fffdf9;
+  --bg-surface: #ffffff;
+  --bg-soft: #fdf3f6;
+  --bg-band: #fef6e4;
+  --bg-accent-tint: #fce7ef;
+
+  --ink-primary: #2d232a;
+  --ink-secondary: #5c4e57;
+  --ink-muted: #7a6b74;
+
+  --brand-pink: #df3f77;
+  --brand-pink-hover: #c53165;
+  --brand-pink-soft: #f7c5d8;
+
+  --confetti-1: #df3f77;
+  --confetti-2: #f4b740;
+  --confetti-3: #68b89e;
+  --confetti-4: #7ea8e6;
+
+  --border-subtle: rgba(45, 35, 42, 0.1);
+  --border-strong: rgba(223, 63, 119, 0.32);
+  --radius-card: 1.5rem;
+  --radius-btn: 9999px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-logo {
+  font-family: var(--font-logo);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+.card-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+}
+
+.btn-primary {
+  background-color: var(--brand-pink);
+  color: #ffffff;
+  border-radius: var(--radius-btn);
+  transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-pink-hover);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-btn);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-secondary:hover {
+  border-color: var(--brand-pink);
+  background-color: var(--bg-accent-tint);
+  transform: translateY(-1px);
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
+.balloon-float {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+
+.balloon-float-delayed {
+  animation: floatGentle 6.4s ease-in-out 1.4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .balloon-float,
+  .balloon-float-delayed {
+    animation: none;
+  }
+}

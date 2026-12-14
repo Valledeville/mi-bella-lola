@@ -1,0 +1,6 @@
+{
+  "name": "Mi bella Lola — Cumpleaños y Eventos Infantiles",
+  "description": "Organización y decoración de cumpleaños y eventos infantiles: arcos y mosaicos de globos, candy bar y escenografías temáticas a medida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
