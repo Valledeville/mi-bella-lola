@@ -14,13 +14,11 @@ const NAV_ITEMS = [
 interface NavbarProps {
   onReserveClick: () => void;
   isMobileMode: boolean;
-  hasPreviewBar?: boolean;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
   onReserveClick,
   isMobileMode,
-  hasPreviewBar = false,
 }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -32,7 +30,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   }, [isMobileMode]);
 
   const headerPositionClass = isMobileMode
-    ? `sticky ${hasPreviewBar ? 'top-14' : 'top-0'} z-40`
+    ? 'sticky top-0 z-40'
     : 'fixed top-0 inset-x-0 z-40';
 
   return (

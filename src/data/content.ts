@@ -1,3 +1,10 @@
+import heroCumpleanosImg from '../assets/images/hero_cumpleanos_globos_1797261117789.jpg';
+import galeriaMosaicoImg from '../assets/images/galeria_mosaico_globos_1797261119695.jpg';
+import galeriaCandyBarImg from '../assets/images/galeria_candy_bar_1797261121287.jpg';
+import galeriaSafariImg from '../assets/images/galeria_cumpleanos_safari_1797261122242.jpg';
+import galeriaArcoirisImg from '../assets/images/galeria_cumpleanos_arcoiris_1797261122104.jpg';
+import galeriaIntegralImg from '../assets/images/galeria_escenografia_integral_1797261123236.jpg';
+
 export type ProposalId = 'pastel' | 'editorial' | 'jardin';
 
 export interface StyleProposal {
@@ -113,7 +120,7 @@ export interface GalleryItem {
 }
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_cumpleanos_globos_1797261117789.jpg',
+  src: heroCumpleanosImg,
   alt: 'Decoración de cumpleaños infantil con arco orgánico de globos pastel, panel de madera y mesa dulce iluminada con luz natural',
 };
 
@@ -126,7 +133,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     packRef: 'Pack Temático',
     caption:
       'Número gigante artesanal relleno de miniglobos en tonos rosa empolvado, crema y champán junto a guirnalda orgánica.',
-    image: '/src/assets/images/galeria_mosaico_globos_1797261119695.jpg',
+    image: galeriaMosaicoImg,
     alt: 'Mosaico gigante de globos con forma de número cinco en tonos rosa pastel y crema junto a mesa de cumpleaños',
     featuredSpan: true,
   },
@@ -138,7 +145,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     packRef: 'Pack Temático',
     caption:
       'Mesa dulce completa para 20 invitados con soportes cerámicos, papelería personalizada y arco orgánico en rosa y eucalipto.',
-    image: '/src/assets/images/galeria_candy_bar_1797261121287.jpg',
+    image: galeriaCandyBarImg,
     alt: 'Candy bar infantil con tarta de dos pisos, cupcakes, macarons y guirnalda de globos en verde salvia y rosa',
   },
   {
@@ -149,7 +156,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     packRef: 'Pack Temático',
     caption:
       'Escenografía cálida de sabana con siluetas de madera, taburetes de ratán y guirnalda orgánica en verdes y tierra.',
-    image: '/src/assets/images/galeria_cumpleanos_safari_1797261122242.jpg',
+    image: galeriaSafariImg,
     alt: 'Cumpleaños temático de safari con jirafa y león de madera, arco de globos verde y arena y mesa de merienda',
   },
   {
@@ -160,7 +167,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     packRef: 'Pack Integral',
     caption:
       'Paneles curvos en pastel, nube de globos multicolor y mesa baja infantil con cojines para una merienda inolvidable.',
-    image: '/src/assets/images/galeria_cumpleanos_arcoiris_1797261122104.jpg',
+    image: galeriaArcoirisImg,
     alt: 'Escenografía de cumpleaños temático arcoíris con paneles pastel, gran arco de globos y mesa baja con cojines para niños',
     featuredSpan: true,
   },
@@ -172,7 +179,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     packRef: 'Pack Integral',
     caption:
       'Montaje integral al aire libre con paneles a medida, gran cascada de globos, zona infantil completa y banderines de papel.',
-    image: '/src/assets/images/galeria_escenografia_integral_1797261123236.jpg',
+    image: galeriaIntegralImg,
     alt: 'Celebración infantil integral en pérgola de jardín con paneles pastel, globos orgánicos y mesas infantiles',
   },
   {
@@ -183,7 +190,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     packRef: 'Pack Básico',
     caption:
       'Decoración focal en melocotón, arena y rosa claro con panel circular de madera y guirnalda textil artesanal.',
-    image: '/src/assets/images/hero_cumpleanos_globos_1797261117789.jpg',
+    image: heroCumpleanosImg,
     alt: 'Arco orgánico de globos pastel junto a panel semicircular de madera y mesa de cumpleaños en salón luminoso',
   },
 ];
